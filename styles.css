@@ -1,0 +1,11 @@
+:root{--bg:#f6f8fb;--card:#fff;--accent:#0ea5a4}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:var(--bg);color:#0f172a}
+.hero{background:linear-gradient(90deg,#0ea5a4,#6366f1);color:#fff;padding:2rem;text-align:center}
+.container{max-width:1000px;margin:1.5rem auto;padding:0 1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.btns button{margin-right:.5rem;padding:.5rem 0.75rem;border-radius:6px;border:1px solid #ddd;background:#fff;cursor:pointer}
+.email{background:#f3f4f6;padding:.75rem;border-radius:6px}
+#score{margin-top:.75rem;font-weight:600}
+.foot{text-align:center;padding:1rem;color:#374151}
